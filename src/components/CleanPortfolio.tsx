@@ -147,7 +147,6 @@ const REFERENCE_PROJECTS = [
 
 const CONTACT_EMAIL = 'ma.nessh.dev@gmail.com';
 const GITHUB_URL = 'https://github.com/manishcodes-dot';
-const WHATSAPP_PHONE = '+977 9844915216';
 const WHATSAPP_URL = 'https://wa.me/9779844915216?text=Hi%20Manish,%20I%20saw%20your%20portfolio!';
 
 const ProjectCursorFollower: React.FC<{
@@ -902,35 +901,26 @@ export const CleanPortfolio: React.FC<CleanPortfolioProps> = () => {
             </div>
 
             {/* Direct WhatsApp Contact Card */}
-            <div className="p-4 -mx-3 sm:-mx-4 rounded-2xl hover:bg-zinc-100/70 border border-transparent hover:border-zinc-200/60 transition-colors">
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Chat with Manish Rana on WhatsApp"
+              className="group block p-4 -mx-3 sm:-mx-4 rounded-2xl hover:bg-zinc-100/70 border border-transparent hover:border-zinc-200/60 transition-colors cursor-pointer"
+            >
               <div className="flex items-center justify-between gap-4">
                 <h3 className="text-base sm:text-lg font-bold text-zinc-950">
                   WhatsApp
                 </h3>
-                <a
-                  href={WHATSAPP_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Chat with Manish Rana on WhatsApp"
-                  className="px-3 py-1 rounded-lg border border-emerald-300/80 bg-emerald-50 hover:bg-emerald-100 text-xs font-mono font-medium text-emerald-800 transition-colors flex items-center gap-1.5 cursor-pointer shadow-2xs"
-                >
+                <span className="px-3 py-1 rounded-lg border border-emerald-300/80 bg-emerald-50 group-hover:bg-emerald-100 text-xs font-mono font-medium text-emerald-800 transition-colors flex items-center gap-1.5 shadow-2xs">
                   <Icons.whatsapp className="w-3.5 h-3.5 text-emerald-600" />
                   <span>Chat on WhatsApp</span>
-                </a>
+                </span>
               </div>
-              <a
-                href={WHATSAPP_URL}
-                target="_blank"
-                rel="noreferrer"
-                aria-label="Open WhatsApp conversation"
-                className="text-sm text-zinc-700 hover:text-zinc-950 font-medium hover:underline block mt-1 font-mono"
-              >
-                {WHATSAPP_PHONE}
-              </a>
-              <p className="text-xs text-zinc-500 mt-1 font-normal">
+              <p className="text-xs text-zinc-500 mt-1.5 font-normal">
                 Fastest response for project inquiries, freelance discussions, and quick catch-ups.
               </p>
-            </div>
+            </a>
           </div>
         </section>
 
